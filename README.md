@@ -173,10 +173,22 @@ A hands-on project demonstrating **stored procedures, triggers**, JDBC connectiv
 
 ---
 
+---
+
 <div align="center">
 
-### 💡 *"First, solve the problem. Then, write the code."* — John Johnson
+<h2>Thanks for visiting my profile! 👨‍💻</h2>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:16213e,50:1a1a2e,100:0d1117&height=120&section=footer" width="100%"/>
+<p>
+Passionate about building scalable applications, solving challenging problems, and continuously learning new technologies.
+</p>
+
+<p>
+⭐ If you found my projects interesting, feel free to star them and connect with me!
+</p>
+
+<h3>💙 Happy Coding! 🚀</h3>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=150&color=gradient&section=footer"/>
 
 </div>
