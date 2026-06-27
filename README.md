@@ -35,22 +35,12 @@ Here are some ideas to get you started:
 
 ## 👨‍💻 About Me
 
-```java
-public class PremKumar {
-    String name     = "T S Prem Kumar";
-    String role     = "Java Full Stack Developer";
-    String location = "Tamil Nadu, India 🇮🇳";
-    String email    = "premkumar51778@gmail.com";
+👋 Hi, I'm **T S Prem Kumar** — a passionate **Java Full Stack Developer** based in **Tamil Nadu, India 🇮🇳**
 
-    String[] focus  = {
-        "Building scalable REST APIs with Spring Boot",
-        "Crafting responsive UIs with React JS",
-        "Exploring AI integrations with Claude API & Spring AI"
-    };
-}
-```
-
-> 🎯 Passionate Java Full Stack Developer with hands-on experience in building end-to-end web applications using **Spring Boot** and **React JS**. I enjoy crafting clean, scalable backend APIs and intuitive frontend interfaces. Currently expanding my expertise into **AI-powered development** with tools like Claude API, LangChain4j, and Spring AI.
+- 🚀 I build scalable **REST APIs** with Spring Boot and clean, responsive UIs with **React JS**
+- 🤖 Currently exploring **AI-powered development** using Claude API, LangChain4j, and Spring AI
+- 💡 I love turning real-world problems into clean, efficient code — from database design to deployment
+- 📫 Reach me at: **premkumar51778@gmail.com**
 
 ---
 
