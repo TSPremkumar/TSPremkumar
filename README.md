@@ -1,4 +1,4 @@
-## Hi there 👋
+<!--## Hi there 👋 -->
 
 <!--
 **TSPremkumar/TSPremkumar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,7 +14,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-<h1 align="center">Hi 👋, I'm Prem Kumar</h1>
+<h1 align="center">Hi there 👋, I'm Prem Kumar</h1>
 <h3 align="center">Aspiring Java Full Stack Developer | Problem Solver | Open Source Enthusiast</h3>
 
 <p align="center">
